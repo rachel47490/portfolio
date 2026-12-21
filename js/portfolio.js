@@ -76,3 +76,6 @@ tags.forEach(tag => {
 });
 
 renderProjects(projects); // show everything at first
+
+btn.type = "button";
+btn.setAttribute("aria-pressed", "false");
