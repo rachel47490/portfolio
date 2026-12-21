@@ -1,3 +1,44 @@
+/* ===== 1. Variables: global fonts and colors ===== */
+:root {
+  --font-main: Arial, sans-serif;
+  --color-text: #1f2937;
+  --color-bg: #ffffff;
+  --color-primary: #1d4ed8;
+  --color-border: #d1d5db;
+  --space: 1rem;
+}
+
+/* ===== 2. Reset ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* ===== 3. Main container: centered with whitespace ===== */
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: calc(var(--space) * 2) var(--space);
+}
+
+section { margin-bottom: 3rem; }
+
+/* ===== 4. Project card ===== */
+.card {
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  padding: var(--space);
+}
+
 * { box-sizing: border-box; }
 body { font-family: Arial, sans-serif; margin: 0; line-height: 1.6; }
  
@@ -64,3 +105,4 @@ a { color: #2563eb; margin-right: 0.5rem; }
 .filters button { padding: 0.4rem 1rem; border: 2px solid #2563eb; background: #fff; color: #2563eb; border-radius: 999px; cursor: pointer; }
 .filters button.active { background: #2563eb; color: #fff; }
 .filters button:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+
