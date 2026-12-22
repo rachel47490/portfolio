@@ -147,58 +147,28 @@ a:focus-visible,
   border-radius: var(--radius-md);
 }
 
-.links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--gap-md);
-  margin-top: auto;
-}
+.links { display: flex; gap: 0.75rem; margin-top: auto; }
+.btn-live { background: #2563eb; color: #fff; padding: 0.4rem 0.9rem; border-radius: 6px; text-decoration: none; }
+.btn-code { border: 2px solid #2563eb; color: #2563eb; padding: 0.4rem 0.9rem; border-radius: 6px; text-decoration: none; 
 
-.btn-live,
-.btn-code {
-  padding: var(--padding-sm) var(--padding-md);
-  border-radius: var(--radius-sm);
-  text-decoration: none;
-}
+.tags { display: flex; gap: 0.5rem; list-style: none; padding: 0; }
+.tags li { background: #e0f2fe; padding: 0.2rem 0.6rem; border-radius: 999px; }
 
-.btn-live {
-  color: var(--color-white);
-  background: var(--color-primary);
-}
+a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
 
-.btn-code {
-  border: 2px solid var(--color-primary);
-  color: var(--color-primary);
-  background: var(--color-white);
-}
+@media (min-width: 480px) { .card h3 { font-size: 1.25rem; } }
+@media (min-width: 768px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .gallery { grid-template-columns: repeat(3, 1fr); } }
 
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--gap-sm);
-  padding: 0;
-  list-style: none;
-}
+header { text-align: center; padding: 2rem 1rem; }
+header > p { width: 100%; margin: 0 auto; text-align: center; }
 
-.tags li {
-  padding: var(--space-xs) var(--padding-sm);
-  border-radius: var(--radius-pill);
-  background: var(--color-tag-bg);
-}
+main { max-width: 900px; margin: 0 auto; padding: 0 1rem; }
 
-.site-footer {
-  padding: var(--padding-lg) var(--padding-md);
-  text-align: center;
-}
+a { color: #2563eb; margin-right: 0.5rem; }
 
-@media (min-width: 768px) {
-  nav ul {
-    flex-direction: row;
-    justify-content: center;
-    gap: var(--gap-lg);
-  }
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.filters button { padding: 0.4rem 1rem; border: 2px solid #2563eb; background: #fff; color: #2563eb; border-radius: 999px; cursor: pointer; }
+.filters button.active { background: #2563eb; color: #fff; }
+.filters button:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
 
-  .card h3 {
-    font-size: var(--font-size-lg);
-  }
-}
