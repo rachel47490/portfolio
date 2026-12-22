@@ -45,8 +45,8 @@ function renderProjects(items) {
           ${p.techStack.map(t => `<li>${t}</li>`).join("")}
         </ul>
         <div class="links">
-          <a class="btn-live" href="${p.links.live}">Live Preview</a>
-          <a class="btn-code" href="${p.links.code}">GitHub</a>
+          <a class="btn-live" href="${p.links.live}" target="_blank" rel="noopener noreferrer">Live Preview</a>
+          <a class="btn-code" href="${p.links.code}" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </article>`;
   });
